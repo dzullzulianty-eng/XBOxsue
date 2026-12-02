@@ -1,0 +1,17 @@
+{
+  "project": "XBOX G88 EDITION",
+  "stage": "2-core-integration-build-pipeline",
+  "minimum_android_api": 29,
+  "minimum_android_name": "Android 10",
+  "abi": ["arm64-v8a"],
+  "target_ram_gb": 4,
+  "recommended_ram_gb": 8,
+  "target_soc_examples": ["MediaTek Helio G80", "MediaTek Helio G88"],
+  "primary_renderer": "Vulkan",
+  "opengl_es_emulation_renderer": "disabled-until-real-backend-is-implemented-and-tested",
+  "fps_goal": 30,
+  "fps_goal_is_guaranteed": false,
+  "software_overclock": false,
+  "core_base": "https://github.com/Ashnar2602/X-OG_Mobile",
+  "core_commit": "dc9ee229430a2a9d5f0735817254929fbfedc473"
+}

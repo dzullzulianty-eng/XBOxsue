@@ -1,0 +1,1 @@
+date_time,device_model,soc,gpu,android_version,ram_total_gb,ram_available_before_gb,vulkan_version,game_name,test_scene,duration_minutes,avg_fps_produced,avg_fps_presented,crash_or_freeze,thermal_issue,audio_input_ok,result,notes
